@@ -142,12 +142,15 @@ export default function VotePage() {
 
   if (entries.length === 0) {
     return (
-      <div className="min-h-screen bg-[#0a0a0a] text-white flex items-center justify-center p-4">
-        <div className="text-center">
-          <h1 className="text-3xl font-bold mb-4">OPERATION HAWKINS 2.0</h1>
-          <p className="text-gray-400 mb-6">No entries yet. Be the first to deploy your photo!</p>
-          <Link href="/" className="inline-block bg-white text-black px-6 py-3 rounded-lg hover:bg-gray-200 transition">
-            Submit Entry
+      <div className="min-h-screen bg-[#050000] text-white flex items-center justify-center p-4 selection:bg-red-600">
+        <div className="max-w-md w-full text-center border-2 border-red-900/50 bg-black/40 p-12 rounded-lg shadow-[0_0_50px_rgba(153,0,0,0.2)]">
+          <h1 className="text-5xl font-title font-black mb-6 tracking-tighter text-red-600 text-glow">OPERATION HAWKINS 2.0</h1>
+          <div className="mb-8 px-4 py-2 border border-red-900/30 bg-red-950/10 rounded inline-block">
+            <span className="text-red-800 font-bold tracking-widest text-xs uppercase font-mono">EMPTY DATABASE</span>
+          </div>
+          <p className="text-red-400/60 mb-8 uppercase tracking-widest text-xs font-bold">No subjects registered. Initiate deployment sequence.</p>
+          <Link href="/" className="retro-button inline-block px-8 py-4 rounded text-sm">
+            DEPLOY ASSET
           </Link>
         </div>
       </div>
